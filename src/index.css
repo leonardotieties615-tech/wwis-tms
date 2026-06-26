@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+/* Remove this line if src/styles/mobile.css does not exist */
+/* @import './styles/mobile.css'; */
+
+:root {
+  --primary: #0066cc;
+  --primary-dark: #004c99;
+  --primary-light: #d6ecff;
+  --accent: #ff0000;
+  --accent-dark: #cc0000;
+  --bg: #d6ecff;
+  --surface: #ffffff;
+  --surface-hover: #f0f8ff;
+  --sidebar-bg: #0066cc;
+  --sidebar-border: rgba(255, 255, 255, 0.2);
+  --text-primary: #003366;
+  --text-muted: #4d79a6;
+  --text-on-dark: #ffffff;
+  --text-on-dark-muted: rgba(255, 255, 255, 0.7);
+  --border: #99ccff;
+  --border-strong: #ff0000;
+  --danger: #ff0000;
+  --success: #0066cc;
+  --warning: #004c99;
+  --radius: 0;
+  --radius-lg: 0;
+  --radius-sm: 0;
+  --radius-icon: 12px;
+  --radius-avatar: 50%;
+  --icon-circle-border: 2px dotted;
+  --shadow: 4px 4px 0 rgba(0, 102, 204, 0.15);
+  --shadow-lg: 8px 8px 0 rgba(0, 102, 204, 0.2);
+  --font: 'DM Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Paste the remainder of your CSS below this line if needed. */
