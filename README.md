@@ -1,4 +1,4 @@
-# Wwise Digital Task Management System
+Workplace module
 
 A centralized digital task management platform replacing Wwise's physical book-based system. Supports real-time collaboration across four branches: **Upington**, **Centurion**, **Cape Town**, and **Dubai**.
 
